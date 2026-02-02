@@ -1,0 +1,41 @@
+/* ==================== 平板 (768px - 1024px) ==================== */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+    }
+}
+
+/* ==================== 手機 (小於 768px) ==================== */
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .navbar .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* ==================== 超小螢幕 (小於 480px) ==================== */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+}
